@@ -99,14 +99,5 @@ public function addRendezVous(RendezVous $rendezVous): static
     return $this;
 }
 
-public function removeRendezVous(RendezVous $rendezVous): static
-{
-    if ($this->rendezVous->removeElement($rendezVous)) {
-        if ($rendezVous->getMedecin() === $this) {
-            $rendezVous->setMedecin(null);
-        }
-    }
 
-    return $this;
-}
 }
